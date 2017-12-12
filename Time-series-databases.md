@@ -1,9 +1,9 @@
 ## Prometheus
 
-### Pros
+**Pros**:
 - Pull model
 
-### Cons
+**Cons**:
 - Configuration
 
 ## InfluxDB
