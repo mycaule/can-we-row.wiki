@@ -2,4 +2,4 @@
 
 ## InfluxDB
 
-## Grafite
+## Graphite
