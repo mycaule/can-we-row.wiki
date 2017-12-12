@@ -10,9 +10,9 @@
 **Cons**:
 - Configuration
 
-[Prometheus - Recording Rules](https://prometheus.io/docs/prometheus/latest/configuration/recording_rules/)
-[Prometheus - Alerting Rules](https://prometheus.io/docs/prometheus/latest/configuration/alerting_rules/)
-[Prometheus - Best practices](https://prometheus.io/docs/practices/naming/)
+* [Prometheus - Recording Rules](https://prometheus.io/docs/prometheus/latest/configuration/recording_rules/)
+* [Prometheus - Alerting Rules](https://prometheus.io/docs/prometheus/latest/configuration/alerting_rules/)
+* [Prometheus - Best practices](https://prometheus.io/docs/practices/naming/)
 
 ## InfluxDB
 
@@ -22,4 +22,4 @@
 
 ## Cassandra
 
-[Basic Time Series with Cassandra](http://www.rubyscale.com/post/143067470585/basic-time-series-with-cassandra)
+* [Basic Time Series with Cassandra](http://www.rubyscale.com/post/143067470585/basic-time-series-with-cassandra)
