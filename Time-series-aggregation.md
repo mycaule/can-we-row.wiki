@@ -23,3 +23,4 @@
 ## Cassandra
 
 * [Basic Time Series with Cassandra](http://www.rubyscale.com/post/143067470585/basic-time-series-with-cassandra)
+* [Cassandra Node.js driver](https://github.com/datastax/nodejs-driver)
