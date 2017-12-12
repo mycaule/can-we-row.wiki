@@ -6,7 +6,9 @@
 **Cons**:
 - Configuration
 
-[Prometheus Best practices](https://prometheus.io/docs/practices/naming/)
+[Prometheus - Recording Rules](https://prometheus.io/docs/prometheus/latest/configuration/recording_rules/)
+[Prometheus - Alerting Rules](https://prometheus.io/docs/prometheus/latest/configuration/alerting_rules/)
+[Prometheus - Best practices](https://prometheus.io/docs/practices/naming/)
 
 ## InfluxDB
 
