@@ -21,3 +21,5 @@
 ## Druid
 
 ## Cassandra
+
+[Basic Time Series with Cassandra](http://www.rubyscale.com/post/143067470585/basic-time-series-with-cassandra)
